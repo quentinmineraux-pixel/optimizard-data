@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T16:45:00+01:00",
+  "updated": "2026-12-03T18:00:00+01:00",
   "contests": [
     {
       "id": "jules-danemark-2026",
@@ -313,6 +313,47 @@
       ],
       "comment": "",
       "guide": ""
+    },
+    {
+      "id": "vvf-noel-2026",
+      "title": "Grand tirage de Noël VVF",
+      "brand": "VVF",
+      "prize": "Une semaine pour 4 personnes dans le VVF de ton choix (valeur estimée)",
+      "value": 600,
+      "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=mrH7K3S_rU6kTyCjVFJ7JFTVrvY1byNNif0C0p7XpQtUMjg1UE5ZOVJKSlhXR0kzUUJBMlJHTzk2Mi4u",
+      "end": "2026-12-25",
+      "kind": "formulaire",
+      "effort": "1 min",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "voyage",
+        "famille"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "auto",
+      "guide": "Formulaire Microsoft : je remplis tes coordonnées, valide en bas de page."
+    },
+    {
+      "id": "purina-emprunte-2026",
+      "title": "Grand jeu Purina × Emprunte Mon Toutou",
+      "brand": "Purina",
+      "prize": "500 € de croquettes Purina pour ton chien ou ton chat",
+      "value": 500,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfpFkltH1VklIbCPiTlm2GVQZYuktpimmsupBsdG8DDZnEsCA/viewform",
+      "end": "2026-12-29",
+      "kind": "formulaire",
+      "effort": "1 min",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "animaux"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "auto",
+      "guide": "Formulaire Google : indique si tu as un chien ou un chat et son nom, je remplis le reste. Attention, une case d'offres Purina est obligatoire."
     },
     {
       "id": "test-optimizard",

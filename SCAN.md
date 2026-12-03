@@ -20,10 +20,21 @@ Une tâche planifiée le met à jour toutes les heures en suivant ces règles.
    - préférer l'URL exacte de la page du jeu (pas la page d'accueil de la marque) : l'appli s'ouvre directement dessus et remplit le formulaire ;
    - valeur du lot principal ≥ 60 €. En dessous, ne l'ajouter que si le catalogue a moins de 25 concours actifs.
    - Pas de doublon (même organisateur + même opération = même `id`).
-5. **Ajouter** au plus 10 nouveaux concours par passage, au format ci-dessous. Ne jamais inventer une valeur :
+5. **Ajouter** au plus 15 nouveaux concours par passage, au format ci-dessous. Ne jamais inventer une valeur :
    si elle n'est pas publiée, l'estimer à partir du prix public du lot et rester prudent.
 6. Mettre à jour `updated` (ISO 8601, heure de Paris), valider le JSON (`python3 -m json.tool`),
    commit « scan AAAA-MM-JJ HHh : +N / -M » et push. Si rien n'a changé, ne rien committer.
+
+## Où chercher (repérage seulement, jamais de copie)
+Faire au moins 12 recherches différentes par passage, par exemple :
+- « jeu concours » + mois/année, « tirage au sort gratuit » + mois/année, « instants gagnants » + mois/année ;
+- « calendrier de l'avent jeu » (en décembre), « grand jeu » + nom d'enseigne connue (Leclerc, Carrefour, Intermarché, Lidl, Aldi, Fnac, Darty, Boulanger, Decathlon, Intersport, Leroy Merlin, Castorama, Mr Bricolage, Sephora, Nocibé, Yves Rocher, Jules, Kiabi, La Halle, King Jouet, JouéClub, Picard…) ;
+- « jeu concours » + thème (voyage, séjour, high-tech, voiture, bon d'achat, électroménager, animaux) ;
+- rubriques « jeux » des médias (Ouest-France, France Télévisions, M6+, Familiscope, magazines Uni-Médias…).
+Les sites qui recensent des concours (bonsplansmania, concours-du-net, ledemondujeu, dealabs groupe concours…) servent à repérer
+les jeux : on suit leur lien jusqu'à la page de l'organisateur et c'est cette page-là, vérifiée, qui entre au catalogue.
+Ne jamais recopier leurs textes, leurs descriptions ni leurs listes.
+Les formulaires Google Forms / Microsoft Forms publiés par l'organisateur sont acceptés comme URL de jeu.
 
 ## Compatibilité avec l'appli (obligatoire avant publication)
 Un concours n'entre dans le catalogue que si TOUT est vrai, vérifié en ouvrant la page avec WebFetch :
