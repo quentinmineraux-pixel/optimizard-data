@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T15:40:00+01:00",
+  "updated": "2026-12-03T16:20:00+01:00",
   "contests": [
     {
       "id": "jules-danemark-2026",
@@ -65,7 +65,7 @@
       ],
       "audience": "all",
       "regions": [],
-      "guide": "Compte Speedy obligatoire : je t'inscris avec ta boîte Optimizard.",
+      "guide": "Première fois : je t'inscris (prénom, nom, e-mail, téléphone). Ensuite ton e-mail suffit pour jouer chaque jour.",
       "compat": "compte"
     },
     {
@@ -108,7 +108,7 @@
       ],
       "audience": "all",
       "regions": [],
-      "guide": "Formulaire + petit captcha chiffré : tape le code, je valide sans la newsletter.",
+      "guide": "Formulaire + un code à recopier à la fin, je valide sans la newsletter.",
       "compat": "auto"
     },
     {
@@ -151,48 +151,8 @@
       ],
       "audience": "all",
       "regions": [],
-      "guide": "Roue à tourner chaque jour : formulaire puis un tap sur la roue.",
-      "compat": "jeu"
-    },
-    {
-      "id": "beziers-sejour-2026",
-      "title": "Quiz Béziers Méditerranée",
-      "brand": "Béziers Méditerranée",
-      "prize": "2 nuits pour 2 à l'Hôtel Particulier de Béziers",
-      "value": 560,
-      "url": "https://www.beziers-mediterranee.com/agenda/venez-feter-noel-a-beziers-mediterranee/jeu-concours-de-noel-a-beziers-mediterranee/",
-      "end": "2027-01-03",
-      "kind": "quiz",
-      "effort": "2 min",
-      "chance": "haute",
-      "replay": "once",
-      "tags": [
-        "voyage"
-      ],
-      "audience": "all",
-      "regions": [],
-      "guide": "Quiz puis formulaire : réponds aux questions, je remplis tes coordonnées.",
-      "compat": "quiz"
-    },
-    {
-      "id": "vetoavenue-specific-2026",
-      "title": "Quiz VetoAvenue",
-      "brand": "VetoAvenue",
-      "prize": "1 an de croquettes Specific (jusqu'à 420 € pour un chien) + 2 mugs personnalisés",
-      "value": 420,
-      "url": "https://www.vetoavenue.fr/blog/grand-jeu-concours-noel-2026-n197",
-      "end": "2026-12-06",
-      "kind": "quiz",
-      "effort": "2 min",
-      "chance": "haute",
-      "replay": "once",
-      "tags": [
-        "animaux"
-      ],
-      "audience": "all",
-      "regions": [],
-      "guide": "Article du jeu : le quiz et le formulaire sont dans la page.",
-      "compat": "quiz"
+      "guide": "Je remplis et je choisis le magasin le plus proche de ton code postal. Ensuite, un tap sur la roue.",
+      "compat": "auto"
     },
     {
       "id": "test-optimizard",

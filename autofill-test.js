@@ -7,7 +7,7 @@ var SUBMIT = /(valider|je valide|envoyer|participer|participez|je participe|je j
 var NEWSLETTER_YES = /(accepte de recevoir|recevoir (la |les )?(newsletter|offres|actualit)|avec (la )?newsletter|j'accepte les offres)/i;
 var NEWSLETTER_NO = /(sans (recevoir )?(la )?newsletter|sans les offres|non merci|ne souhaite pas|pas recevoir|ne pas recevoir)/i;
 var OPTIN = /(newsletter|offres|partenaires|bons plans|actualit[ée]s|informations commerciales|communications|sms|promotion)/i;
-var RULES = /(r[eè]glement|cgu|conditions g[ée]n[ée]rales|conditions de participation|j'ai lu|majeur|18 ans|politique de confidentialit)/i;
+var RULES = /(r[eè]glement|rgpd|cgu|conditions g[ée]n[ée]rales|conditions de participation|j'ai lu|majeur|18 ans|politique de confidentialit)/i;
 var DONE = /(participation (a bien [ée]t[ée] |est )?(enregistr|prise en compte|valid)|merci (pour|de) (ta|votre) participation|vous avez gagn|tu as gagn|vous avez perdu|tu as perdu|perdu !|dommage|pas gagn|retentez|revenez demain|reviens demain|[àa] demain|d[ée]j[àa] particip|d[ée]j[àa] jou[ée]|bonne chance pour le tirage|inscrit au tirage)/i;
 var MONTHS = ['janv','f[ée]v','mars','avr','mai','juin','juil','ao[uû]','sept','oct','nov','d[ée]c'];
 var MAP = {
@@ -48,7 +48,7 @@ function checks(){
   all('md-checkbox,[role=checkbox]').forEach(function(e){ if(e.tagName==='INPUT'||!vis(e)) return; out.push({el:e, tgt:e, on:e.getAttribute('aria-checked')==='true'||e.classList.contains('md-checked'), text:((e.getAttribute('aria-label')||'')+' '+(e.innerText||'')).toLowerCase()}); });
   return out;
 }
-function rulesText(t){ return RULES.test(t) && !(OPTIN.test(t) && !/r[eè]glement|cgu|conditions/i.test(t)); }
+function rulesText(t){ return RULES.test(t) && !/optin|opt-in/.test(t) && !(OPTIN.test(t) && !/r[eè]glement|cgu|conditions|rgpd/i.test(t)); }
 function isRules(b){ var t=boxText(b); return RULES.test(t) && !(OPTIN.test(t) && !/r[eè]glement|cgu|conditions/i.test(t)); }
 function setVal(el,v){
   var ro=el.readOnly; if(ro) el.removeAttribute('readonly');
@@ -192,13 +192,19 @@ window.__opti = {
       setVal(el,p[key]); n++;
     }
     checks().forEach(function(c){ if(c.on&&!rulesText(c.text)&&OPTIN.test(c.text)){ realClick(c.el); unchecked++; } });  // décoche les pubs pré-cochées
-    // menus Angular Material (md-select) : civilité
-    all('md-select').filter(vis).forEach(function(ms){
-      var t=((ms.getAttribute('aria-label')||'')+' '+(ms.getAttribute('name')||'')+' '+(ms.getAttribute('placeholder')||'')+' '+(ms.innerText||'')+' '+(ms.parentElement?ms.parentElement.innerText:'')).toLowerCase();
-      if(!p.civ||!/civilit|titre|genre|sexe|gender/.test(t)||ms.querySelector('.md-select-value:not(.md-select-placeholder) .md-text')) return;
-      n++; realClick(ms);
-      setTimeout(function(){ var o=all('md-option').filter(vis).filter(function(x){ var v=(x.innerText||'').toLowerCase().trim(); return p.civ==='M'?/^(m\.?|mr\.?|monsieur|homme)$/.test(v):/^(mme|madame|femme|mlle)/.test(v); })[0]; if(o) realClick(o); else { try{ document.body.click(); }catch(e){} } }, 450);
-    });
+    // menus Angular Material (md-select) : civilité, magasin le plus proche du code postal…
+    var mds=all('md-select').filter(vis).filter(function(ms){ return !ms.querySelector('.md-select-value:not(.md-select-placeholder) .md-text')&&ms.getAttribute('aria-disabled')!=='true'; });
+    n+=mds.length;
+    (function next(i){ if(i>=mds.length) return; var ms=mds[i];
+      var t=((ms.getAttribute('aria-label')||'')+' '+(ms.getAttribute('name')||'')+' '+(ms.getAttribute('placeholder')||'')+' '+(ms.innerText||'')).toLowerCase();
+      realClick(ms);
+      setTimeout(function(){ var opts=all('md-option').filter(vis), pick=null;
+        if(/civilit|titre|genre|sexe|gender/.test(t)){ if(p.civ) pick=opts.filter(function(x){ var v=(x.innerText||'').toLowerCase().trim(); return p.civ==='M'?/^(m\.?|mr\.?|monsieur|homme)$/.test(v):/^(mme|madame|femme|mlle)/.test(v); })[0]; }
+        else if(p.zip&&/^\d{5}$/.test(p.zip)){ var best=1e9; opts.forEach(function(x){ var m=(x.innerText||'').match(/(^|\D)(\d{5})(\D|$)/); if(!m) return; var d=Math.abs(+m[2]-+p.zip)+(m[2].slice(0,2)===p.zip.slice(0,2)?0:100000); if(d<best){ best=d; pick=x; } }); }
+        if(pick) realClick(pick); else { var bd=document.querySelector('md-backdrop,.md-select-backdrop'); if(bd) realClick(bd); ms.classList.add('opti-glow'); emit('missing', 1); }
+        setTimeout(function(){ next(i+1); }, 400);
+      }, 500);
+    })(0);
     var boxes=pendingRules();
     var targets=boxes.slice();
     var c=captcha(); if(c.any) targets=targets.concat(c.frames.length?c.frames:(c.inputs.length?c.inputs:c.widgets.slice(0,1)));
