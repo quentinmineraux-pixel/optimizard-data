@@ -17,6 +17,7 @@ Une tâche planifiée le met à jour toutes les heures en suivant ces règles.
      (pas les concours uniquement Instagram/Facebook/X, pas les jeux d'argent ni de casino) ;
    - ouvert aux résidents de France métropolitaine (régional accepté : remplir `regions` avec les numéros de département) ;
    - URL officielle qui répond (WebFetch) ; date de fin connue et future ;
+   - préférer l'URL exacte de la page du jeu (pas la page d'accueil de la marque) : l'appli s'ouvre directement dessus et remplit le formulaire ;
    - valeur du lot principal ≥ 60 €. En dessous, ne l'ajouter que si le catalogue a moins de 25 concours actifs.
    - Pas de doublon (même organisateur + même opération = même `id`).
 5. **Ajouter** au plus 10 nouveaux concours par passage, au format ci-dessous. Ne jamais inventer une valeur :
@@ -41,7 +42,8 @@ Une tâche planifiée le met à jour toutes les heures en suivant ces règles.
   "tags": ["voyage","high-tech","maison","bricolage","beaute","mode","shopping","argent","gaming","sport","auto","famille","animaux","gastronomie","culture"],
   "audience": "all | F | M",
   "regions": [],
-  "answers": "réponses du quiz si publiées par l'organisateur (optionnel)"
+  "answers": "réponses du quiz si publiées par l'organisateur (optionnel)",
+  "guide": "une phrase pour l'assistant de l'appli : ce qu'il faut faire sur la page (compte obligatoire, case du jour, mini-jeu, captcha…)"
 }
 ```
 `chance` : « haute » pour les petites marques et jeux locaux ou à réponse/mini-jeu, « faible » pour les très grandes
