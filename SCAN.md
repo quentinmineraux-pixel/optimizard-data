@@ -46,7 +46,9 @@ Acceptés avec `kind` et `compat` = `instagram`, à condition d'avoir l'URL exac
 (https://www.instagram.com/p/… ou /reel/…), trouvée sur le compte officiel de la marque. Jamais une simple page de profil.
 Remplir `steps` (liste courte des gestes demandés : s'abonner à tel compte, liker, taguer N amis…) et `comment`
 (un commentaire type, sans faux identifiants). Lot ≥ 60 €, date de fin connue. L'appli ouvre Instagram et affiche
-ces étapes dans une bulle : c'est le joueur qui fait les gestes, rien n'est automatisé sur Instagram.
+ces étapes dans une bulle :
+(Instagram interdit la lecture automatique de ses pages : ne pas tenter de les ouvrir. Les infos — lot, valeur, date, gestes — viennent de la page officielle de la marque ou d'un article qui cite la publication ; à défaut, ne pas ajouter.)
+Suite : c'est le joueur qui fait les gestes, rien n'est automatisé sur Instagram.
 
 ## Format d'un concours
 ```json

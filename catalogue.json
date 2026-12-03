@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T16:20:00+01:00",
+  "updated": "2026-12-03T16:45:00+01:00",
   "contests": [
     {
       "id": "jules-danemark-2026",
@@ -153,6 +153,166 @@
       "regions": [],
       "guide": "Je remplis et je choisis le magasin le plus proche de ton code postal. Ensuite, un tap sur la roue.",
       "compat": "auto"
+    },
+    {
+      "id": "biotyfull-ig-2026-12",
+      "title": "Concours Instagram Biotyfull Box",
+      "brand": "Biotyfull Box",
+      "prize": "Lot et date de fin indiqués dans la publication",
+      "value": 0,
+      "url": "https://www.instagram.com/biotyfullbox/p/DgW6iISAN4w/",
+      "end": "",
+      "kind": "instagram",
+      "effort": "20 s",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "beaute"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "instagram",
+      "steps": [
+        "Lis les consignes dans la publication",
+        "Abonne-toi au(x) compte(s) demandé(s) et like",
+        "Commente comme demandé (souvent en taguant des amis)"
+      ],
+      "comment": "",
+      "guide": ""
+    },
+    {
+      "id": "grandfrais-ig-2026-12",
+      "title": "Concours Instagram Grand Frais",
+      "brand": "Grand Frais",
+      "prize": "Lot et date de fin indiqués dans la publication",
+      "value": 0,
+      "url": "https://www.instagram.com/grandfrais/reel/DgPF-3ZhIQS/",
+      "end": "",
+      "kind": "instagram",
+      "effort": "20 s",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "gastronomie"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "instagram",
+      "steps": [
+        "Lis les consignes dans la publication",
+        "Abonne-toi au(x) compte(s) demandé(s) et like",
+        "Commente comme demandé (souvent en taguant des amis)"
+      ],
+      "comment": "",
+      "guide": ""
+    },
+    {
+      "id": "pampers-ig-2026-12",
+      "title": "Concours Instagram Pampers France",
+      "brand": "Pampers France",
+      "prize": "Lot et date de fin indiqués dans la publication",
+      "value": 0,
+      "url": "https://www.instagram.com/pampers_france/p/DgMyeMRimF3/",
+      "end": "",
+      "kind": "instagram",
+      "effort": "20 s",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "famille"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "instagram",
+      "steps": [
+        "Lis les consignes dans la publication",
+        "Abonne-toi au(x) compte(s) demandé(s) et like",
+        "Commente comme demandé (souvent en taguant des amis)"
+      ],
+      "comment": "",
+      "guide": ""
+    },
+    {
+      "id": "notrejoyeuxbazar-ig-2026-12",
+      "title": "Concours Instagram Notre Joyeux Bazar",
+      "brand": "Notre Joyeux Bazar",
+      "prize": "Lot et date de fin indiqués dans la publication",
+      "value": 0,
+      "url": "https://www.instagram.com/notrejoyeuxbazar/p/DgQEzNoCFZQ/",
+      "end": "",
+      "kind": "instagram",
+      "effort": "20 s",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "famille",
+        "maison"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "instagram",
+      "steps": [
+        "Lis les consignes dans la publication",
+        "Abonne-toi au(x) compte(s) demandé(s) et like",
+        "Commente comme demandé (souvent en taguant des amis)"
+      ],
+      "comment": "",
+      "guide": ""
+    },
+    {
+      "id": "terdav-ig-2026-12",
+      "title": "Concours Instagram Terres d'Aventure",
+      "brand": "Terres d'Aventure",
+      "prize": "Lot et date de fin indiqués dans la publication",
+      "value": 0,
+      "url": "https://www.instagram.com/terresdaventure/p/DfZPA-4CZ0C/",
+      "end": "",
+      "kind": "instagram",
+      "effort": "20 s",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "voyage"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "instagram",
+      "steps": [
+        "Lis les consignes dans la publication",
+        "Abonne-toi au(x) compte(s) demandé(s) et like",
+        "Commente comme demandé (souvent en taguant des amis)"
+      ],
+      "comment": "",
+      "guide": ""
+    },
+    {
+      "id": "bonbonbordeaux-ig-2026-12",
+      "title": "Concours Instagram Le Bonbon Bordeaux",
+      "brand": "Le Bonbon Bordeaux",
+      "prize": "Lot et date de fin indiqués dans la publication",
+      "value": 0,
+      "url": "https://www.instagram.com/le_bonbon_bordeaux/p/DgPmYnRCF0g/",
+      "end": "",
+      "kind": "instagram",
+      "effort": "20 s",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "culture",
+        "gastronomie"
+      ],
+      "audience": "all",
+      "regions": [
+        "33"
+      ],
+      "compat": "instagram",
+      "steps": [
+        "Lis les consignes dans la publication",
+        "Abonne-toi au(x) compte(s) demandé(s) et like",
+        "Commente comme demandé (souvent en taguant des amis)"
+      ],
+      "comment": "",
+      "guide": ""
     },
     {
       "id": "test-optimizard",
