@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-03T10:50:00+01:00",
+  "updated": "2026-12-03T15:30:00+01:00",
   "contests": [
     {
       "id": "jules-danemark-2026",
@@ -14,9 +14,13 @@
       "effort": "1 min",
       "chance": "moyenne",
       "replay": "once",
-      "tags": ["voyage", "mode"],
+      "tags": [
+        "voyage",
+        "mode"
+      ],
       "audience": "M",
-      "regions": []
+      "regions": [],
+      "guide": "Mini-jeu de mémoire (60 s) : à toi de jouer ! Le formulaire vient après, je le remplis."
     },
     {
       "id": "ouestfrance-noel-2026",
@@ -30,9 +34,14 @@
       "effort": "30 s",
       "chance": "faible",
       "replay": "daily",
-      "tags": ["voyage", "high-tech", "maison"],
+      "tags": [
+        "voyage",
+        "high-tech",
+        "maison"
+      ],
       "audience": "all",
-      "regions": []
+      "regions": [],
+      "guide": "Instant gagnant : formulaire puis grattage."
     },
     {
       "id": "speedy-avent-2026",
@@ -46,9 +55,15 @@
       "effort": "1 min",
       "chance": "moyenne",
       "replay": "daily",
-      "tags": ["high-tech", "auto", "gaming", "voyage"],
+      "tags": [
+        "high-tech",
+        "auto",
+        "gaming",
+        "voyage"
+      ],
       "audience": "all",
-      "regions": []
+      "regions": [],
+      "guide": "Compte Speedy obligatoire : je t'inscris avec ta boîte Optimizard."
     },
     {
       "id": "mrbricolage-avent-2026",
@@ -62,9 +77,13 @@
       "effort": "30 s",
       "chance": "faible",
       "replay": "daily",
-      "tags": ["maison", "bricolage"],
+      "tags": [
+        "maison",
+        "bricolage"
+      ],
       "audience": "all",
-      "regions": []
+      "regions": [],
+      "guide": "Calendrier : j'ouvre la case du jour, puis je remplis le formulaire."
     },
     {
       "id": "illicado-noel-2026",
@@ -78,9 +97,14 @@
       "effort": "30 s",
       "chance": "moyenne",
       "replay": "daily",
-      "tags": ["shopping", "argent", "mode"],
+      "tags": [
+        "shopping",
+        "argent",
+        "mode"
+      ],
       "audience": "all",
-      "regions": []
+      "regions": [],
+      "guide": "Formulaire + petit captcha chiffré : tape le code, je valide sans la newsletter."
     },
     {
       "id": "ideesbox-avent-2026",
@@ -94,9 +118,365 @@
       "effort": "20 s",
       "chance": "haute",
       "replay": "daily",
-      "tags": ["maison", "famille", "shopping"],
+      "tags": [
+        "maison",
+        "famille",
+        "shopping"
+      ],
       "audience": "all",
-      "regions": []
+      "regions": [],
+      "guide": "Formulaire simple : je remplis, tu coches le règlement."
+    },
+    {
+      "id": "aldi-noel-2026",
+      "title": "Grand jeu Aldi",
+      "brand": "Aldi",
+      "prize": "Carte cadeau de 2 500 € (tirage) + 385 cartes cadeaux en instants gagnants",
+      "value": 2500,
+      "url": "https://jeu.aldi.fr/",
+      "end": "2027-01-03",
+      "kind": "instant",
+      "effort": "30 s",
+      "chance": "faible",
+      "replay": "daily",
+      "tags": [
+        "shopping",
+        "argent"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Instant gagnant quotidien : formulaire, puis découvre si tu as gagné."
+    },
+    {
+      "id": "asse-avent-2026",
+      "title": "Calendrier de l'Avent ASSE",
+      "brand": "AS Saint-Étienne",
+      "prize": "Une trentaine de lots et d'expériences, environ 6 100 € au total",
+      "value": 6100,
+      "url": "https://jeux.asse.fr/",
+      "end": "2026-12-24",
+      "kind": "instant",
+      "effort": "30 s",
+      "chance": "moyenne",
+      "replay": "daily",
+      "tags": [
+        "sport"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Calendrier : j'ouvre la case du jour. Un compte peut être demandé : je t'inscris."
+    },
+    {
+      "id": "bonobo-highscore-2026",
+      "title": "Jeu Bonobo",
+      "brand": "Bonobo",
+      "prize": "Cartes cadeaux, 500 € au total (tirage parmi les 100 meilleurs scores)",
+      "value": 500,
+      "url": "https://www.bonoboplanet.com/",
+      "end": "2026-12-13",
+      "kind": "mini-jeu",
+      "effort": "1 min",
+      "chance": "haute",
+      "replay": "daily",
+      "tags": [
+        "mode",
+        "shopping"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Jeu à score : joue autant que tu veux, le meilleur score compte. Formulaire ensuite."
+    },
+    {
+      "id": "starbucks-avent-2026",
+      "title": "Calendrier de l'Avent Starbucks",
+      "brand": "Starbucks",
+      "prize": "1 an de boissons (tirage) + bons de 5 à 15 € chaque jour",
+      "value": 15,
+      "url": "https://www.calendrieraventcafe.fr/",
+      "end": "2026-12-24",
+      "kind": "instant",
+      "effort": "1 min",
+      "chance": "moyenne",
+      "replay": "daily",
+      "tags": [
+        "gastronomie"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Compte Starbucks Rewards obligatoire : je t'inscris avec ta boîte Optimizard, confirme ensuite le mail dans l'onglet Boîte."
+    },
+    {
+      "id": "beziers-sejour-2026",
+      "title": "Quiz Béziers Méditerranée",
+      "brand": "Béziers Méditerranée",
+      "prize": "2 nuits pour 2 à l'Hôtel Particulier de Béziers",
+      "value": 560,
+      "url": "https://www.beziers-mediterranee.com/",
+      "end": "2027-01-03",
+      "kind": "quiz",
+      "effort": "2 min",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "voyage"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Ouvre la page « Jeu concours » du site (menu ou bandeau), réponds au quiz : je remplis tes coordonnées."
+    },
+    {
+      "id": "vetoavenue-specific-2026",
+      "title": "Quiz VetoAvenue",
+      "brand": "VetoAvenue",
+      "prize": "1 an de croquettes Specific (jusqu'à 420 € pour un chien) + 2 mugs personnalisés",
+      "value": 420,
+      "url": "https://www.vetoavenue.fr/",
+      "end": "2026-12-06",
+      "kind": "quiz",
+      "effort": "2 min",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "animaux"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Cherche la page du jeu concours sur le site, puis réponds au quiz."
+    },
+    {
+      "id": "familiscope-asterix-2026",
+      "title": "Quiz Familiscope Parc Astérix",
+      "brand": "Familiscope",
+      "prize": "4 billets pour le Parc Astérix (10 lots à gagner, valeur estimée)",
+      "value": 180,
+      "url": "https://www.familiscope.fr/",
+      "end": "2026-12-12",
+      "kind": "quiz",
+      "effort": "2 min",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "famille",
+        "culture"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Rubrique « Jeux concours » du site, puis le quiz Parc Astérix."
+    },
+    {
+      "id": "beauval-avent-2026",
+      "title": "Calendrier de l'Avent ZooParc de Beauval",
+      "brand": "ZooParc de Beauval",
+      "prize": "Séjours et entrées au ZooParc (lots jusqu'à 500 €)",
+      "value": 500,
+      "url": "https://www.jouer.zoobeauval.com/",
+      "end": "2026-12-24",
+      "kind": "instant",
+      "effort": "30 s",
+      "chance": "moyenne",
+      "replay": "daily",
+      "tags": [
+        "famille",
+        "animaux",
+        "voyage"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Calendrier : j'ouvre la case du jour, puis formulaire."
+    },
+    {
+      "id": "chullanka-avent-2026",
+      "title": "Calendrier de l'Avent Chullanka",
+      "brand": "Chullanka",
+      "prize": "Skis (600 €), matériel de montagne et cartes cadeaux",
+      "value": 600,
+      "url": "https://www.chullanka.com/",
+      "end": "2026-12-24",
+      "kind": "instant",
+      "effort": "30 s",
+      "chance": "haute",
+      "replay": "daily",
+      "tags": [
+        "sport"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Cherche le bandeau « Calendrier de l'Avent » sur la page d'accueil."
+    },
+    {
+      "id": "bayard-noel-2026",
+      "title": "Instants gagnants Bayard",
+      "brand": "Bayard Jeunesse",
+      "prize": "Abonnements BayaM (55 €), magazines, livres, bons de 5 €",
+      "value": 55,
+      "url": "https://www.bayard-jeunesse.com/",
+      "end": "2026-12-25",
+      "kind": "instant",
+      "effort": "30 s",
+      "chance": "haute",
+      "replay": "daily",
+      "tags": [
+        "famille",
+        "culture"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Petits lots jeunesse. Cherche le jeu de Noël sur le site."
+    },
+    {
+      "id": "francetv-smartbox-2026",
+      "title": "Quiz France Télévisions",
+      "brand": "France Télévisions",
+      "prize": "Carte Smartbox de 50 €, guides et agendas jardin",
+      "value": 50,
+      "url": "https://www.francetelevisions.fr/",
+      "end": "2026-12-04",
+      "kind": "quiz",
+      "effort": "2 min",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "culture"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Se termine demain à 11h30. Rubrique jeux du site."
+    },
+    {
+      "id": "francetv-deniro-2026",
+      "title": "Quiz livre De Niro",
+      "brand": "France Télévisions",
+      "prize": "Le livre « De Niro. L'affranchi » (10 exemplaires)",
+      "value": 35,
+      "url": "https://www.francetelevisions.fr/",
+      "end": "2026-12-13",
+      "kind": "quiz",
+      "effort": "2 min",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "culture"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Rubrique jeux du site."
+    },
+    {
+      "id": "citizenkid-jeux-2026",
+      "title": "Quiz Citizen Kid",
+      "brand": "Citizen Kid",
+      "prize": "Jeux de société (5 lots de 15 €)",
+      "value": 15,
+      "url": "https://www.citizenkid.com/",
+      "end": "2026-12-08",
+      "kind": "quiz",
+      "effort": "2 min",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "famille"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Rubrique « Jeux concours » du site."
+    },
+    {
+      "id": "cdlm-cheque-2026",
+      "title": "Tirage Comptoir de la mer",
+      "brand": "Comptoir de la mer",
+      "prize": "Chèque cadeau de 50 €",
+      "value": 50,
+      "url": "https://www.cdlm.info/",
+      "end": "2026-12-31",
+      "kind": "formulaire",
+      "effort": "30 s",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "shopping"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Cherche le jeu concours sur la page d'accueil."
+    },
+    {
+      "id": "billetreduc-avent-2026",
+      "title": "Calendrier de l'Avent BilletReduc",
+      "brand": "BilletReduc",
+      "prize": "Places de spectacle et cartes cadeaux",
+      "value": 0,
+      "url": "https://www.billetreduc.com/",
+      "end": "2026-12-24",
+      "kind": "instant",
+      "effort": "30 s",
+      "chance": "moyenne",
+      "replay": "daily",
+      "tags": [
+        "culture"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Compte BilletReduc demandé : je t'inscris. Valeur des lots non communiquée."
+    },
+    {
+      "id": "produitenbretagne-avent-2026",
+      "title": "Calendrier de l'Avent Produit en Bretagne",
+      "brand": "Produit en Bretagne",
+      "prize": "Cadeaux surprises chaque jour",
+      "value": 0,
+      "url": "https://www.produitenbretagne.bzh/",
+      "end": "2026-12-24",
+      "kind": "instant",
+      "effort": "30 s",
+      "chance": "haute",
+      "replay": "daily",
+      "tags": [
+        "gastronomie"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Calendrier : case du jour. Valeur des lots non communiquée."
+    },
+    {
+      "id": "intersport-avent-2026",
+      "title": "Calendrier de l'Avent Intersport",
+      "brand": "Intersport",
+      "prize": "Vélos (260 €), montres Garmin (230 €), packs padel, cartes cadeaux 100 €",
+      "value": 280,
+      "url": "https://www.intersport.fr/",
+      "end": "2026-12-24",
+      "kind": "instant",
+      "effort": "1 min",
+      "chance": "moyenne",
+      "replay": "daily",
+      "tags": [
+        "sport"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Ce calendrier passe par l'appli Intersport : à tester pour voir comment Optimizard réagit (signale-le si c'est bloquant)."
+    },
+    {
+      "id": "kidiklik-alsace-2026",
+      "title": "Jeu KidiKlik Alsace",
+      "brand": "KidiKlik",
+      "prize": "Séjours en famille et entrées Europa-Park",
+      "value": 0,
+      "url": "https://alsace.kidiklik.fr/",
+      "end": "2026-12-14",
+      "kind": "formulaire",
+      "effort": "30 s",
+      "chance": "haute",
+      "replay": "once",
+      "tags": [
+        "famille"
+      ],
+      "audience": "all",
+      "regions": [
+        "67",
+        "68"
+      ],
+      "guide": "Jeu réservé à l'Alsace."
     },
     {
       "id": "test-optimizard",
