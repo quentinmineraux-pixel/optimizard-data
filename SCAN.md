@@ -25,6 +25,22 @@ Une tâche planifiée le met à jour toutes les heures en suivant ces règles.
 6. Mettre à jour `updated` (ISO 8601, heure de Paris), valider le JSON (`python3 -m json.tool`),
    commit « scan AAAA-MM-JJ HHh : +N / -M » et push. Si rien n'a changé, ne rien committer.
 
+## Compatibilité avec l'appli (obligatoire avant publication)
+Un concours n'entre dans le catalogue que si TOUT est vrai, vérifié en ouvrant la page avec WebFetch :
+1. `url` est la page du jeu elle-même (formulaire, bouton « jouer », calendrier ou quiz visible dessus).
+   Jamais la page d'accueil d'une marque, une rubrique « jeux concours » ou un article qui renvoie ailleurs.
+   Si la page exacte est introuvable ou ne peut pas être ouverte (bloquée, erreur), le concours n'est PAS ajouté.
+2. La participation se fait entièrement sur le web : pas d'appli à télécharger, pas de réseau social,
+   pas de vérification par SMS, pas de photo ou de texte créatif à envoyer, pas d'achat.
+3. Le titre, le lot, la valeur et la date de fin du catalogue sont ceux lus sur la page officielle.
+Remplir `compat` :
+- `auto`   : formulaire simple, instant gagnant ou calendrier (l'appli fait tout sauf la case règlement) ;
+- `compte` : un compte sur le site est demandé (l'appli le crée) ;
+- `quiz`   : des questions à répondre (mettre les réponses dans `answers` si l'organisateur les donne) ;
+- `jeu`    : mini-jeu que le joueur doit faire lui-même.
+Viser au moins deux tiers de concours `auto` ou `compte`. À chaque passage, revérifier aussi 5 concours
+déjà au catalogue (URL toujours valide, jeu toujours ouvert) et retirer ceux qui ne passent plus.
+
 ## Format d'un concours
 ```json
 {
@@ -43,6 +59,7 @@ Une tâche planifiée le met à jour toutes les heures en suivant ces règles.
   "audience": "all | F | M",
   "regions": [],
   "answers": "réponses du quiz si publiées par l'organisateur (optionnel)",
+  "compat": "auto | compte | quiz | jeu",
   "guide": "une phrase pour l'assistant de l'appli : ce qu'il faut faire sur la page (compte obligatoire, case du jour, mini-jeu, captcha…)"
 }
 ```
