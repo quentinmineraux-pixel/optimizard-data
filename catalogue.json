@@ -170,6 +170,30 @@
       "audience": "all",
       "regions": [],
       "compat": "auto"
+    },
+    {
+      "id": "test-instagram",
+      "title": "Test de la bulle Instagram",
+      "brand": "Optimizard",
+      "prize": "Rien à gagner : pour essayer la bulle par-dessus Instagram",
+      "value": 0,
+      "url": "https://www.instagram.com/",
+      "end": "",
+      "kind": "instagram",
+      "effort": "20 s",
+      "chance": "test",
+      "replay": "daily",
+      "tags": [],
+      "audience": "all",
+      "regions": [],
+      "compat": "instagram",
+      "steps": [
+        "Abonne-toi au compte de l'organisateur",
+        "Like la publication du concours",
+        "Commente en taguant 2 amis"
+      ],
+      "comment": "Je tente ma chance ! @ami1 @ami2",
+      "guide": ""
     }
   ]
 }

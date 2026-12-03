@@ -14,7 +14,7 @@ Une tâche planifiée le met à jour toutes les heures en suivant ces règles.
    on va sur la page de l'organisateur et on prend l'URL officielle.
 4. **Garder** un concours seulement si :
    - gratuit, sans obligation d'achat, participation par formulaire, instant gagnant, quiz ou mini-jeu sur une page web
-     (pas les concours uniquement Instagram/Facebook/X, pas les jeux d'argent ni de casino) ;
+     (Instagram accepté selon la section dédiée ; pas Facebook/X/TikTok, pas les jeux d'argent ni de casino) ;
    - ouvert aux résidents de France métropolitaine (régional accepté : remplir `regions` avec les numéros de département) ;
    - URL officielle qui répond (WebFetch) ; date de fin connue et future ;
    - préférer l'URL exacte de la page du jeu (pas la page d'accueil de la marque) : l'appli s'ouvre directement dessus et remplit le formulaire ;
@@ -30,7 +30,7 @@ Un concours n'entre dans le catalogue que si TOUT est vrai, vérifié en ouvrant
 1. `url` est la page du jeu elle-même (formulaire, bouton « jouer », calendrier ou quiz visible dessus).
    Jamais la page d'accueil d'une marque, une rubrique « jeux concours » ou un article qui renvoie ailleurs.
    Si la page exacte est introuvable ou ne peut pas être ouverte (bloquée, erreur), le concours n'est PAS ajouté.
-2. La participation se fait entièrement sur le web : pas d'appli à télécharger, pas de réseau social,
+2. La participation se fait entièrement sur le web (ou sur Instagram, voir plus bas) : pas d'appli à télécharger, pas d'autre réseau social,
    pas de vérification par SMS, pas de photo ou de texte créatif à envoyer, pas d'achat.
 3. Le titre, le lot, la valeur et la date de fin du catalogue sont ceux lus sur la page officielle.
 Remplir `compat` :
@@ -40,6 +40,13 @@ Remplir `compat` :
 - `jeu`    : mini-jeu que le joueur doit faire lui-même.
 Viser au moins deux tiers de concours `auto` ou `compte`. À chaque passage, revérifier aussi 5 concours
 déjà au catalogue (URL toujours valide, jeu toujours ouvert) et retirer ceux qui ne passent plus.
+
+## Concours Instagram
+Acceptés avec `kind` et `compat` = `instagram`, à condition d'avoir l'URL exacte de la publication du concours
+(https://www.instagram.com/p/… ou /reel/…), trouvée sur le compte officiel de la marque. Jamais une simple page de profil.
+Remplir `steps` (liste courte des gestes demandés : s'abonner à tel compte, liker, taguer N amis…) et `comment`
+(un commentaire type, sans faux identifiants). Lot ≥ 60 €, date de fin connue. L'appli ouvre Instagram et affiche
+ces étapes dans une bulle : c'est le joueur qui fait les gestes, rien n'est automatisé sur Instagram.
 
 ## Format d'un concours
 ```json
