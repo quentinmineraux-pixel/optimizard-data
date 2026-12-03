@@ -1,0 +1,52 @@
+# Scan horaire du catalogue Optimizard
+
+Ce dépôt contient `catalogue.json`, lu par l'appli Android Optimizard
+(https://raw.githubusercontent.com/quentinmineraux-pixel/optimizard-data/main/catalogue.json).
+Une tâche planifiée le met à jour toutes les heures en suivant ces règles.
+
+## Étapes d'un passage
+1. `git pull`, lire `catalogue.json`.
+2. **Nettoyer** : supprimer les concours dont `end` est passé (date du jour, Europe/Paris).
+   Ne jamais toucher à `test-optimizard` ni aux champs `sponsor`.
+3. **Chercher** des concours français ouverts, lancés récemment (WebSearch : « jeu concours » + mois/année,
+   « calendrier de l'avent jeu », « grand jeu » + marque, pages « nouveaux concours » des agrégateurs).
+   Les agrégateurs servent seulement à repérer : on ne recopie jamais leurs textes ni leurs listes,
+   on va sur la page de l'organisateur et on prend l'URL officielle.
+4. **Garder** un concours seulement si :
+   - gratuit, sans obligation d'achat, participation par formulaire, instant gagnant, quiz ou mini-jeu sur une page web
+     (pas les concours uniquement Instagram/Facebook/X, pas les jeux d'argent ni de casino) ;
+   - ouvert aux résidents de France métropolitaine (régional accepté : remplir `regions` avec les numéros de département) ;
+   - URL officielle qui répond (WebFetch) ; date de fin connue et future ;
+   - valeur du lot principal ≥ 60 €. En dessous, ne l'ajouter que si le catalogue a moins de 25 concours actifs.
+   - Pas de doublon (même organisateur + même opération = même `id`).
+5. **Ajouter** au plus 10 nouveaux concours par passage, au format ci-dessous. Ne jamais inventer une valeur :
+   si elle n'est pas publiée, l'estimer à partir du prix public du lot et rester prudent.
+6. Mettre à jour `updated` (ISO 8601, heure de Paris), valider le JSON (`python3 -m json.tool`),
+   commit « scan AAAA-MM-JJ HHh : +N / -M » et push. Si rien n'a changé, ne rien committer.
+
+## Format d'un concours
+```json
+{
+  "id": "marque-operation-annee",
+  "title": "Nom court du jeu",
+  "brand": "Organisateur",
+  "prize": "Lot principal en quelques mots",
+  "value": 500,
+  "url": "https://page-officielle-du-jeu",
+  "end": "AAAA-MM-JJ",
+  "kind": "formulaire | instant | quiz | mini-jeu",
+  "effort": "20 s | 30 s | 1 min | 2 min",
+  "chance": "haute | moyenne | faible",
+  "replay": "daily | once",
+  "tags": ["voyage","high-tech","maison","bricolage","beaute","mode","shopping","argent","gaming","sport","auto","famille","animaux","gastronomie","culture"],
+  "audience": "all | F | M",
+  "regions": [],
+  "answers": "réponses du quiz si publiées par l'organisateur (optionnel)"
+}
+```
+`chance` : « haute » pour les petites marques et jeux locaux ou à réponse/mini-jeu, « faible » pour les très grandes
+marques nationales en instants gagnants, « moyenne » sinon.
+
+## Mise en avant payante (`sponsor`)
+`"sponsor": {"bid": 150, "until": "AAAA-MM-JJ"}` est posé à la main par Quentin quand une marque a payé.
+La tâche planifiée ne crée, ne modifie et ne supprime jamais ce champ.
