@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-03T18:00:00+01:00",
+  "updated": "2026-12-04T06:54:00+01:00",
   "contests": [
     {
       "id": "jules-danemark-2026",
@@ -354,6 +354,46 @@
       "regions": [],
       "compat": "auto",
       "guide": "Formulaire Google : indique si tu as un chien ou un chat et son nom, je remplis le reste. Attention, une case d'offres Purina est obligatoire."
+    },
+    {
+      "id": "bordeauxaeroport-thailande-2026",
+      "title": "Billets pour la Thaïlande",
+      "brand": "Bordeaux Aéroport",
+      "prize": "2 billets A/R Turkish Airlines Bordeaux → Bangkok ou Phuket",
+      "value": 3650,
+      "url": "https://www.bordeaux.aeroport.fr/inscrivez-vous-le-formulaire-tentez-remporter-vos-billets-pour-la-thailande",
+      "end": "2026-12-17",
+      "kind": "formulaire",
+      "effort": "1 min",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "voyage"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "auto",
+      "guide": "Formulaire simple (adresse et mobile demandés) puis tirage au sort le 18 décembre : je remplis, tu coches le règlement. Départ de Bordeaux."
+    },
+    {
+      "id": "giant-noel-2026",
+      "title": "Jeu-concours Giant Noël",
+      "brand": "Giant Bicycles",
+      "prize": "Un vélo Giant Roam 4",
+      "value": 700,
+      "url": "https://www.giant-bicycles.com/fr/jeu-concours-giant-noel",
+      "end": "2026-12-23",
+      "kind": "formulaire",
+      "effort": "30 s",
+      "chance": "moyenne",
+      "replay": "once",
+      "tags": [
+        "sport"
+      ],
+      "audience": "all",
+      "regions": [],
+      "compat": "auto",
+      "guide": "Accepte les cookies pour voir le formulaire du grand tirage, puis je le remplis. Les packs hebdomadaires se jouent sur Instagram, pas ici."
     },
     {
       "id": "test-optimizard",
