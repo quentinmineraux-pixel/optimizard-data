@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-04T06:54:00+01:00",
+  "updated": "2026-12-05T06:57:00+01:00",
   "contests": [
     {
       "id": "jules-danemark-2026",
@@ -394,6 +394,27 @@
       "regions": [],
       "compat": "auto",
       "guide": "Accepte les cookies pour voir le formulaire du grand tirage, puis je le remplis. Les packs hebdomadaires se jouent sur Instagram, pas ici."
+    },
+    {
+      "id": "gouiran-avent-2026",
+      "title": "Calendrier de l'Avent Gouiran Beauté",
+      "brand": "Gouiran Beauté",
+      "prize": "2 billets pour Disneyland Paris (plus de 1 500 € de cadeaux au total)",
+      "value": 100,
+      "url": "https://www.gouiran-beaute.com/pages/calendrier-de-l-avent",
+      "end": "2026-12-24",
+      "kind": "formulaire",
+      "effort": "30 s",
+      "chance": "haute",
+      "replay": "daily",
+      "tags": [
+        "beaute",
+        "famille"
+      ],
+      "audience": "all",
+      "regions": [],
+      "guide": "Calendrier : j'ouvre la case du jour et je remplis le formulaire (e-mail) ; la case du 24 est obligatoire pour le grand tirage.",
+      "compat": "auto"
     },
     {
       "id": "test-optimizard",
